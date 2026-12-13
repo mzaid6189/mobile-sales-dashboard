@@ -40,7 +40,7 @@ The data was prepared to support analysis across:
 
 - Customer Analysis
 
-- 🎛️ Interactive Filters
+- Interactive Filters
 
 ## 🔍 Key Analysis Areas
 
